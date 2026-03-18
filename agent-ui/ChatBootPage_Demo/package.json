@@ -1,0 +1,14 @@
+{
+  "name": "完整对话启动页 - 侧边栏 + 欢迎页 + 推荐卡片",
+  "description": "An auto-generated demo by dumi",
+  "main": "index.tsx",
+  "dependencies": {
+    "@ant-design/agentic-ui": "2.29.52",
+    "@sofa-design/icons": "1.6.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^4"
+  }
+}
